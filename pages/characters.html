@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de personagens de Injustice Mobile com estatísticas base, habilidades, passivos, builds de gear e interações.">
+    <title>Personagens — Injustice Mobile</title>
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/characters.css">
+</head>
+<body class="characters-body">
+    <header class="page-topbar">
+        <div class="topbar-inner">
+            <a href="../index.html" id="btn-back-home" class="back-btn">← Voltar</a>
+            <h1 class="page-heading">Personagens</h1>
+        </div>
+    </header>
+
+    <main class="characters-main">
+        <section id="charGrid" class="char-grid" aria-label="Lista de personagens"></section>
+    </main>
+
+    <div
+        id="modal"
+        class="modal-overlay"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-label="Detalhes do personagem"
+    >
+        <div id="modalContent" class="modal"></div>
+    </div>
+
+    <script src="../assets/js/characters-data.js"></script>
+    <script src="../assets/js/characters.js"></script>
+</body>
+</html>

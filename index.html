@@ -1,127 +1,22 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Injustice Mobile Max Guide</title>
-    <link href="assets/css/tailwind.css" rel="stylesheet">
-    <style>
-        body {
-            background-image: url('dados/assets/fotoindex.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        .overlay {
-            background: rgba(10, 12, 18, 0.85);
-        }
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 4px;
-        }
-        .hero-section {
-            padding: 2rem 0;
-            text-align: center;
-        }
-        .hero-title {
-            font-size: 3.5rem;
-            font-weight: 800;
-            text-shadow: 0 0 28px rgba(225, 29, 72, 0.55);
-            margin-bottom: 1rem;
-            color: #eae7f0;
-        }
-        .hero-text {
-            font-size: 1.25rem;
-            color: #9aa3b8;
-            max-width: 800px;
-            margin: 0 auto 2rem;
-            line-height: 1.6;
-        }
-        .menu-card {
-            background: linear-gradient(180deg, rgba(20,24,34,0.85), rgba(10,12,18,0.95));
-            border: 1px solid rgba(255,255,255,0.08);
-            border-radius: 16px;
-            box-shadow: 0 12px 32px -12px rgba(0,0,0,0.6);
-            transition: all 0.3s ease;
-            padding: 1.25rem;
-            cursor: pointer;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-        }
-        .menu-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 24px 64px -12px rgba(0,0,0,0.75);
-        }
-        .menu-card .card-icon {
-            font-size: 2.25rem;
-            margin-bottom: 1rem;
-        }
-        .menu-card .card-title {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #eae7f0;
-            margin-bottom: 0.5rem;
-        }
-        .menu-card .card-count.page-text-soft {
-            font-size: 0.95rem;
-            color: #9aa3b8;
-        }
-        .menu-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-        @media (min-width: 768px) {
-            .menu-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-        @media (min-width: 1024px) {
-            .menu-grid {
-                grid-template-columns: repeat(6, 1fr);
-            }
-        }
-    </style>
+    <meta name="description" content="Guia completo de Injustice: Gods Among Us Mobile — Personagens, habilidades, passivos, builds de gear e interações.">
+    <title>Injustice Mobile — Guia Oficial</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/home.css">
 </head>
-<body class="bg-ink-950 text-white min-h-screen">
-    <header class="app-header">
-        <div class="container mx-auto px-4 py-6 flex justify-between items-center">
-            <div class="flex items-center">
-                <!-- <img src="dados/assets/foto-logo2.png" alt="Injustice Mobile" style="max-height: 70px; width: auto;"> -->
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <main class="container mx-auto px-4 py-6 flex flex-col items-center">
-        <div class="overlay w-full py-16">
-            <h1 class="text-4xl md:text-5xl font-bold text-center mb-4 hero-title">Injustice Mobile Max Guide</h1>
-            <p class="text-center text-base md:text-lg hero-text max-w-2xl mx-auto mb-12">
-                Explore o mundo de Injustice Mobile com nosso guia completo. Acesse todas as seções para descobrir personagens, gears, recompensas e modos de jogo.
-            </p>
-
-            <div class="w-full max-w-4xl">
-                <a href="characters.html" class="menu-card hover:shadow-2xl transition-all duration-500">
-                    <div class="card-icon">👤</div>
-                    <h2 class="text-3xl md:text-4xl font-bold hero-title">Personagens</h2>
-                    <p class="card-count page-text-soft">Todos os heróis e vilões jogáveis</p>
-                </a>
-            </div>
-        </div>
+<body class="home-body">
+    <main class="home-main">
+        <h1 class="sr-only">Injustice Mobile — Guia Oficial</h1>
+        <a
+            href="pages/characters.html"
+            id="btn-characters"
+            class="characters-tab-btn"
+            aria-label="Personagens"
+        ></a>
     </main>
-
-    <footer class="app-footer">
-        <div class="container mx-auto px-4 py-6">
-            <p class="text-center page-text-soft">
-                © 2026 Guia Injustice Mobile • Todos os direitos reservados •
-                <a href="#" class="page-text-soft hover:text-glow">Termos de Uso</a> •
-                <a href="#" class="page-text-soft hover:text-glow">Política de Privacidade</a>
-            </p>
-        </div>
-    </footer>
 </body>
 </html>
